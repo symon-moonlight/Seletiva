@@ -3,7 +3,7 @@
 $host       = 'localhost';
 $db         = 'cyber_db';
 $user       = 'root';       //credenciais padrão para não afetar a avaliação,
-$pass       = '';           //num ambiente em produção seria alterado e armazenado em hash
+$pass       = '';           //num ambiente em produção seriam alteradas e armazenadas em hash
 $charset    = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
@@ -21,3 +21,4 @@ try {
 }
 
 ?>
+
