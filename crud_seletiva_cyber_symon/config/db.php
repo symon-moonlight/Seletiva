@@ -3,7 +3,7 @@
 $host       = 'localhost';
 $db         = 'cyber_db';
 $user       = 'root';       //credenciais padrão para não afetar a avaliação,
-$pass       = '';           //num ambiente em produção seria alterado e armazanado em hash
+$pass       = '';           //num ambiente em produção seria alterado e armazenado em hash
 $charset    = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
@@ -19,4 +19,5 @@ try {
 } catch (\PDOException $e) {
     die("Erro na conexão com o banco de dados: " . $e->getMessage());
 }
+
 ?>
